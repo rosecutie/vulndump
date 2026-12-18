@@ -1,0 +1,8 @@
+# remotes
+
+ReplicatedStorage.FireflyFormRequest [RemoteEvent] parent=ReplicatedStorage
+ReplicatedStorage.Events.Diner [RemoteEvent] parent=Folder
+ReplicatedStorage.Events.Tutorial [RemoteEvent] parent=Folder
+ReplicatedStorage.Events.LevelRewards [RemoteEvent] parent=Folder
+
+total: 5

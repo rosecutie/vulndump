@@ -1,0 +1,15 @@
+[small 118B] StarterPlayer.PlayerModule.PlayerScriptsLoader
+[small 338B] ReplicatedStorage.Shared.GameVersion
+[small 386B] ReplicatedStorage.Shared.WolfPatrolMotion
+[small 331B] StarterPlayer.PlayerModule.CommonUtils.FlagUtil
+[small 172B] StarterPlayer.PlayerModule.Types.PlayerModuleInternalData
+[small 193B] Players.Kwazyx.PlayerScripts.DinerPresentation
+[small 191B] Players.Kwazyx.PlayerScripts.CookingPresentation
+[small 135B] StarterPlayer.PlayerModule.CommonUtils.PlayerModuleEventBus
+[small 132B] StarterPlayer.PlayerModule.Types
+[small 85B] ReplicatedStorage.Shared.FishingPose
+[small 106B] StarterPlayer.PlayerModule
+[small 81B] StarterPlayer.PlayerModule.CommonUtils.VRFirstPersonState
+[tiny 47B] StarterPlayer.PlayerModule.Types.ControlModuleData
+[tiny 47B] StarterPlayer.PlayerModule.Types.EngineInterfaceData
+[tiny 42B] ReplicatedStorage.Shared.SettingsLimit
